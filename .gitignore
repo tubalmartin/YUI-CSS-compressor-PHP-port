@@ -1,5 +1,6 @@
 .*
 !/.gitignore
+!/.gitattributes
 /vendor
 composer.lock
 composer.phar
